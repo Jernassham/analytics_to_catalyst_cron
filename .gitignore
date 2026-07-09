@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets - NEVER commit
+.env
+
+# Catalyst build cache and local machine config
+.build/
+.catalystrc
+catalyst-debug.log
+
+# Editor
+.vscode/

@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "targets": [
+      "zoho_data"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}
