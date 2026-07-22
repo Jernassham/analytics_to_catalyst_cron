@@ -4,7 +4,7 @@ import logging
 import requests
 
 from config.settings import WORKSPACE_ID, VIEW_ID, ORG_ID
-from mongodb.mongodb import get_access_token
+from database.mongodb import get_access_token
 
 logger = logging.getLogger()
 
