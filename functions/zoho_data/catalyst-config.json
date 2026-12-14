@@ -2,7 +2,7 @@
 	"deployment": {
 		"name": "zoho_data",
 		"stack": "python_3_10",
-		"type": "cron",
+		"type": "job",
 		"env_variables": {}
 	},
 	"execution": {

@@ -13,3 +13,6 @@ catalyst-debug.log
 
 # Editor
 .vscode/
+# Local test output
+functions/zoho_data/due_aging__*.json
+functions/zoho_data/aquapartner_mapping__*.json
