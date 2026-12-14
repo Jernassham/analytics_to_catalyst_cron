@@ -114,3 +114,18 @@ Job functions have a 15-minute execution limit. Each export waits up to 5 minute
 | `Access token not found` | No token document in MongoDB. Check `MONGO_URI`, `DATABASE_NAME`, `COLLECTION_NAME`. |
 | Stratus / bucket error | The bucket in `STRATUS_BUCKET_NAME` does not exist in the active project. |
 | `Unable to read input source` | Run `functions:execute` from the folder that contains `job_input.json`. |
+
+actually in env file i need MONGO_URI = "/"
+DATABASE_NAME = ""
+COLLECTION_NAME="AccessToken"
+
+WORKSPACE_ID=""
+VIEW_ID=""
+ORG_ID=""
+
+STRATUS_BUCKET_NAME=""
+
+
+vid=""
+
+
